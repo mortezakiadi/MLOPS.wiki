@@ -13,5 +13,8 @@ CACE: [ “Changing Anything Changes Everything” ](https://proceedings.neurips
 
 <img width="888" alt="image" src="https://user-images.githubusercontent.com/78783675/165428686-32108170-aad5-4c20-abf0-b6cabc83c57c.png">
 
+<img width="888" alt="image" src="https://user-images.githubusercontent.com/78783675/165431500-eedf242f-68dd-4d52-a7e8-f344c78e5f92.png">
+
+
 
 <img width="888" alt="image" src="https://user-images.githubusercontent.com/78783675/165427628-ec370d56-99a4-45af-982f-9368b3a53acc.png">
