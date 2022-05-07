@@ -22,6 +22,6 @@ CACE: [ “Changing Anything Changes Everything” ](https://proceedings.neurips
 
 <img width="888" alt="image" src="https://user-images.githubusercontent.com/78783675/165427628-ec370d56-99a4-45af-982f-9368b3a53acc.png">
 
-Now see the graphic in this page:
+Now see the animation in this page:
 
 > https://read.deeplearning.ai/the-batch/issue-91/
