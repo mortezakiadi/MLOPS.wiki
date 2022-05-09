@@ -33,4 +33,15 @@ Now see the animation in this page:
 <img width="1034" alt="image" src="https://user-images.githubusercontent.com/78783675/167469991-9549f5b8-eb69-497b-910d-b8a603d977fa.png">
 
 <b> KubeFlow:</b>
-<img width="1109" alt="image" src="https://user-images.githubusercontent.com/78783675/167466441-a3a8d0f4-b2be-4885-aa92-05f1f24c60ab.png">
+<img width="1092" alt="image" src="https://user-images.githubusercontent.com/78783675/167474900-7b3eed98-b4c6-482f-bea2-822d3e0edccf.png">
+
+<b> KubeFlow Pipeline Components and Experiments:</b>
+
+<img width="1126" alt="image" src="https://user-images.githubusercontent.com/78783675/167475113-ee9eed37-68b3-4ccd-98ed-a39d9f5fb55c.png">
+
+<b> MLflow Components:</b>
+
+<img width="423" alt="image" src="https://user-images.githubusercontent.com/78783675/167475259-58b05c80-f1a1-4004-843b-602c92cd175e.png">
+
+
+
