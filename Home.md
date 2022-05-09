@@ -28,6 +28,6 @@ Now see the animation in this page:
 > https://read.deeplearning.ai/the-batch/issue-91/
 
 
-Apache Airflow:
+<b> Apache Airflow:</b>
 
-<img width="775" alt="image" src="https://user-images.githubusercontent.com/78783675/167459482-6f6b651f-01a0-426d-96f3-bbc2fbfac7a9.png">
+<img width="775" alt="image" src="https://user-images.githubusercontent.com/78783675/167460172-dc446e83-6036-4178-9594-3f3dd81743e9.png">
