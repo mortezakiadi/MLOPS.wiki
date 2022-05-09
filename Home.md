@@ -31,3 +31,6 @@ Now see the animation in this page:
 <b> Apache Airflow:</b>
 
 <img width="775" alt="image" src="https://user-images.githubusercontent.com/78783675/167460172-dc446e83-6036-4178-9594-3f3dd81743e9.png">
+
+<b> KubeFlow:</b>
+<img width="1094" alt="image" src="https://user-images.githubusercontent.com/78783675/167462096-6e9cc62d-4b20-480f-80d9-0b10df53a99d.png">
