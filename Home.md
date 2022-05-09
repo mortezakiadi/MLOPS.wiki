@@ -30,7 +30,7 @@ Now see the animation in this page:
 
 <b> Apache Airflow:</b>
 
-<img width="775" alt="image" src="https://user-images.githubusercontent.com/78783675/167460172-dc446e83-6036-4178-9594-3f3dd81743e9.png">
+<img width="1034" alt="image" src="https://user-images.githubusercontent.com/78783675/167469895-ab1c7368-cff9-4202-ac33-ea5c7cfbc4c5.png">
 
 <b> KubeFlow:</b>
 <img width="1109" alt="image" src="https://user-images.githubusercontent.com/78783675/167466441-a3a8d0f4-b2be-4885-aa92-05f1f24c60ab.png">
