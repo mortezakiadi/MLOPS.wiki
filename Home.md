@@ -13,13 +13,6 @@ CACE: [ “Changing Anything Changes Everything” ](https://proceedings.neurips
 
 <img width="888" alt="image" src="https://user-images.githubusercontent.com/78783675/165428686-32108170-aad5-4c20-abf0-b6cabc83c57c.png">
 
-Apache Airflow:
-<img width="775" alt="image" src="https://user-images.githubusercontent.com/78783675/167459482-6f6b651f-01a0-426d-96f3-bbc2fbfac7a9.png">
-
-
-Apache Airflow:
-
-<img width="775" alt="image" src="https://user-images.githubusercontent.com/78783675/167459411-4a08f894-f8e5-4ee1-b3de-9c4e8bfbd59b.png">
 
 <img width="888" alt="image" src="https://user-images.githubusercontent.com/78783675/165431500-eedf242f-68dd-4d52-a7e8-f344c78e5f92.png">
 
@@ -33,3 +26,8 @@ Apache Airflow:
 Now see the animation in this page:
 
 > https://read.deeplearning.ai/the-batch/issue-91/
+
+
+Apache Airflow:
+
+<img width="775" alt="image" src="https://user-images.githubusercontent.com/78783675/167459482-6f6b651f-01a0-426d-96f3-bbc2fbfac7a9.png">
