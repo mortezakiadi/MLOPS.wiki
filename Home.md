@@ -48,7 +48,8 @@ Now see the animation in this page:
 <b> ML Platform:</b>
 <img width="669" alt="image" src="https://user-images.githubusercontent.com/78783675/167519706-6aeb95dd-c1e7-4f25-a620-ebb59858566c.png">
 
-<b> MLOps can have many pipelines and repositories:</b>
+
+<b> MLOps can have many environments, pipelines and repositories:</b>
 
 ![image](https://user-images.githubusercontent.com/78783675/167523116-691eb7be-7876-4577-a734-eb820ba29311.png)
 
