@@ -43,5 +43,8 @@ Now see the animation in this page:
 
 <img width="423" alt="image" src="https://user-images.githubusercontent.com/78783675/167475259-58b05c80-f1a1-4004-843b-602c92cd175e.png">
 
+<b> ML Platform:</b>
+<img width="669" alt="image" src="https://user-images.githubusercontent.com/78783675/167519706-6aeb95dd-c1e7-4f25-a620-ebb59858566c.png">
+
 
 
