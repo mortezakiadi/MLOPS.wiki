@@ -53,3 +53,14 @@ Now see the animation in this page:
 
 ![image](https://user-images.githubusercontent.com/78783675/167523116-691eb7be-7876-4577-a734-eb820ba29311.png)
 
+
+<b> SageMaker Components for Kubeflow:</b>
+
+> https://docs.aws.amazon.com/sagemaker/latest/dg/kubernetes-sagemaker-components-for-kubeflow-pipelines.html
+
+
+<b> SageMaker Projects:</b>
+
+<img width="747" alt="image" src="https://user-images.githubusercontent.com/78783675/167527737-7171e752-5660-4050-8157-fd5396e66dd2.png">
+
+
