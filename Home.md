@@ -61,6 +61,6 @@ Now see the animation in this page:
 
 <b> SageMaker Projects:</b>
 
-<img width="747" alt="image" src="https://user-images.githubusercontent.com/78783675/167527737-7171e752-5660-4050-8157-fd5396e66dd2.png">
+<img width="747" alt="image" src="https://user-images.githubusercontent.com/78783675/167527789-9c332b69-5ba5-4f1a-9e8e-7adcbf89c721.png">
 
 
