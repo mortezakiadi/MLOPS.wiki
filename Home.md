@@ -28,6 +28,35 @@ Now see the animation in this page:
 > https://read.deeplearning.ai/the-batch/issue-91/
 
 
+<b> Machine Learning Development Lifecycle (MLDC)</b> 
+ > https://github.com/aws-samples/mlops-amazon-sagemaker/blob/master/2-Bring-Your-Own/README.md
+
+![image](https://user-images.githubusercontent.com/78783675/167892540-aed8f9e8-44e9-4602-b600-5014c2d0a259.png)
+
+<b> How different roles and tools interoperate in different MLOps maturity levels:</b> 
+
+ > https://github.com/aws-samples/mlops-amazon-sagemaker/blob/master/2-Bring-Your-Own/README.md
+
+Manual:
+
+![image](https://user-images.githubusercontent.com/78783675/167892921-c2d8e19d-5311-498c-93d5-6aa28ee3a35d.png)
+
+Repeatable:
+
+![image](https://user-images.githubusercontent.com/78783675/167893048-6cd73e5b-2206-4116-8219-234255892019.png)
+
+
+Reliable:
+
+![image](https://user-images.githubusercontent.com/78783675/167893169-41bb8e87-4d82-4518-abe8-501f6e60dac3.png)
+
+
+Optimized:
+
+![image](https://user-images.githubusercontent.com/78783675/167893308-12a4e2bf-d57e-4f8f-a0e0-e993b0b60a9b.png)
+
+
+
 <b> Apache Airflow:</b>
 
 <img width="1034" alt="image" src="https://user-images.githubusercontent.com/78783675/167469991-9549f5b8-eb69-497b-910d-b8a603d977fa.png">
