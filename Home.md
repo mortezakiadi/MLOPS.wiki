@@ -53,6 +53,12 @@ Now see the animation in this page:
 
 ![image](https://user-images.githubusercontent.com/78783675/167523116-691eb7be-7876-4577-a734-eb820ba29311.png)
 
+<b> MLOps Workload Orchestrator: </b>
+
+> https://aws.amazon.com/solutions/implementations/mlops-workload-orchestrator/
+
+![image](https://user-images.githubusercontent.com/78783675/167891875-d735261a-353c-4cad-87dc-ef56500ceae4.png)
+
 
 <b> SageMaker Components for Kubeflow:</b>
 
