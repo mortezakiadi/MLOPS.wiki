@@ -99,4 +99,7 @@ Optimized:
 
 <img width="726" alt="image" src="https://user-images.githubusercontent.com/78783675/167527891-08f95844-1851-4aa7-928b-2e0e68ad9e1f.png">
 
+<b> Endpoint Patterns:</b>
+
+![image](https://user-images.githubusercontent.com/78783675/167958920-cc613390-176f-4954-bda0-e3c83c466280.png)
 
