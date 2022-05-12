@@ -103,3 +103,8 @@ Optimized:
 
 ![image](https://user-images.githubusercontent.com/78783675/167958920-cc613390-176f-4954-bda0-e3c83c466280.png)
 
+
+<b> Deployment Strategies</b>
+
+
+![image](https://user-images.githubusercontent.com/78783675/168125553-9b1020df-efe1-4f9e-a0a5-a3907ac76c4f.png)
