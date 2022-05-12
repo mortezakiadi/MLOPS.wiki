@@ -110,6 +110,12 @@ Optimized:
 ![image](https://user-images.githubusercontent.com/78783675/168126511-d86842d5-21ed-4cbd-8428-0729b10ca35b.png)
 
 
-![image](https://user-images.githubusercontent.com/78783675/168126686-dd664aa0-f0c9-48bf-b16b-1d4f85de2e34.png)
+![image](https://user-images.githubusercontent.com/78783675/168126875-5b089412-3f6b-4469-9407-57f056969dc8.png)
+
+![image](https://user-images.githubusercontent.com/78783675/168126957-30361f9f-f9e8-44c8-814d-391d02544df2.png)
+
+
+![image](https://user-images.githubusercontent.com/78783675/168127019-ae3fdbdd-86bb-4260-8f50-a7ce41dc74d7.png)
+
 
 
