@@ -81,6 +81,8 @@ Optimized:
 ### Kubeflow and SageMaker Integration:
 > [Introducing Amazon SageMaker Components for Kubeflow Pipelines](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-components-for-kubeflow-pipelines/)
 
+> [SageMaker Components for Kubeflow Pipelines](https://docs.aws.amazon.com/sagemaker/latest/dg/kubernetes-sagemaker-components-for-kubeflow-pipelines.html)
+
 <b> MLflow Components:</b>
 
 <img width="423" alt="image" src="https://user-images.githubusercontent.com/78783675/167475259-58b05c80-f1a1-4004-843b-602c92cd175e.png">
