@@ -112,9 +112,10 @@ CACE: [ “Changing Anything Changes Everything” ](https://proceedings.neurips
 
 
 
-<b> SageMaker Projects:</b>
+# <b> SageMaker Projects:</b>
 
-![image](https://user-images.githubusercontent.com/78783675/170890988-8da64c8e-6b22-4aec-9d8d-3aaf8c54e746.png)
+![image](https://user-images.githubusercontent.com/78783675/170892597-06d2d83b-d799-482a-910e-f38889d1da1c.png)
+
 
 <b> Real time inference:</b>
 
