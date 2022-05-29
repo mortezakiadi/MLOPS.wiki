@@ -67,9 +67,9 @@ Optimized:
 ![image](https://user-images.githubusercontent.com/78783675/170888583-d943b8f2-f8ef-46a9-9588-5dd8e584b19b.png)
 
 
-<b> Apache Airflow:</b>
+## <b> Apache Airflow:</b>
 
-<img width="1034" alt="image" src="https://user-images.githubusercontent.com/78783675/167469991-9549f5b8-eb69-497b-910d-b8a603d977fa.png">
+![image](https://user-images.githubusercontent.com/78783675/170890509-ad36ee92-0dc4-4e86-8104-dd4fffa65575.png)
 
 <b> KubeFlow:</b>
 <img width="1092" alt="image" src="https://user-images.githubusercontent.com/78783675/167474900-7b3eed98-b4c6-482f-bea2-822d3e0edccf.png">
