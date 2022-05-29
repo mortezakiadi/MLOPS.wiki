@@ -62,6 +62,9 @@ Optimized:
 
 ![image](https://user-images.githubusercontent.com/78783675/167893308-12a4e2bf-d57e-4f8f-a0e0-e993b0b60a9b.png)
 
+### Automation and Orchestration: 
+
+![image](https://user-images.githubusercontent.com/78783675/170888583-d943b8f2-f8ef-46a9-9588-5dd8e584b19b.png)
 
 
 <b> Apache Airflow:</b>
