@@ -117,12 +117,12 @@ CACE: [ “Changing Anything Changes Everything” ](https://proceedings.neurips
 ![image](https://user-images.githubusercontent.com/78783675/170892597-06d2d83b-d799-482a-910e-f38889d1da1c.png)
 
 
-<b> Real time inference:</b>
+# <b> Real time inference:</b>
 
 ![image](https://user-images.githubusercontent.com/78783675/167958920-cc613390-176f-4954-bda0-e3c83c466280.png)
 
 
-<b> Deployment Strategies</b>
+# <b> Deployment Strategies</b>
 
 
 ![image](https://user-images.githubusercontent.com/78783675/168126511-d86842d5-21ed-4cbd-8428-0729b10ca35b.png)
