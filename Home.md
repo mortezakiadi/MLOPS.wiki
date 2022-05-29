@@ -1,20 +1,21 @@
 Welcome to the MLOPS wiki!
 
-### Feature Store idea:
+# Feature Store idea:
 
 <img width="748" alt="image" src="https://user-images.githubusercontent.com/78783675/170877760-48755e80-1d3a-4eff-85ed-745e925d4178.png">
 
-### Experiments idea:
+# Experiments idea:
 
 ![image](https://user-images.githubusercontent.com/78783675/170878008-64e38d92-eb81-4dbb-881c-52684d4499fc.png)
 
 
-Links:
+# Links:
 
 [ML/AI capabilities:](https://ml-ops.org/content/motivation)
 
 
 <img width="888" alt="image" src="https://user-images.githubusercontent.com/78783675/165427255-f19a2086-3c40-4d4b-9c53-9df54786a2ea.png">
+
 
 CACE: [ “Changing Anything Changes Everything” ](https://proceedings.neurips.cc/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf)
 
@@ -30,39 +31,39 @@ CACE: [ “Changing Anything Changes Everything” ](https://proceedings.neurips
 
 <img width="888" alt="image" src="https://user-images.githubusercontent.com/78783675/165427628-ec370d56-99a4-45af-982f-9368b3a53acc.png">
 
-Now see the animation in this page:
+### Now see the animation in this page:
 
 > https://read.deeplearning.ai/the-batch/issue-91/
 
 
-<b> Machine Learning Development Lifecycle (MLDC)</b> 
+# <b> Machine Learning Development Lifecycle (MLDC)</b> 
  > https://github.com/aws-samples/mlops-amazon-sagemaker/blob/master/2-Bring-Your-Own/README.md
 
 ![image](https://user-images.githubusercontent.com/78783675/167892540-aed8f9e8-44e9-4602-b600-5014c2d0a259.png)
 
-<b> How different roles and tools interoperate in different MLOps maturity levels:</b> 
+# <b> How different roles and tools interoperate in different MLOps maturity levels:</b> 
 
  > https://github.com/aws-samples/mlops-amazon-sagemaker/blob/master/2-Bring-Your-Own/README.md
 
-Manual:
+### Manual:
 
 ![image](https://user-images.githubusercontent.com/78783675/167892921-c2d8e19d-5311-498c-93d5-6aa28ee3a35d.png)
 
-Repeatable:
+### Repeatable:
 
 ![image](https://user-images.githubusercontent.com/78783675/167893048-6cd73e5b-2206-4116-8219-234255892019.png)
 
 
-Reliable:
+### Reliable:
 
 ![image](https://user-images.githubusercontent.com/78783675/167893169-41bb8e87-4d82-4518-abe8-501f6e60dac3.png)
 
 
-Optimized:
+### Optimized:
 
 ![image](https://user-images.githubusercontent.com/78783675/167893308-12a4e2bf-d57e-4f8f-a0e0-e993b0b60a9b.png)
 
-### Automation and Orchestration: 
+# Automation and Orchestration: 
 
 ![image](https://user-images.githubusercontent.com/78783675/170888583-d943b8f2-f8ef-46a9-9588-5dd8e584b19b.png)
 
@@ -83,9 +84,6 @@ Optimized:
 
 > [SageMaker Components for Kubeflow Pipelines](https://docs.aws.amazon.com/sagemaker/latest/dg/kubernetes-sagemaker-components-for-kubeflow-pipelines.html)
 
-### <b> SageMaker Components for Kubeflow:</b>
-
-> https://docs.aws.amazon.com/sagemaker/latest/dg/kubernetes-sagemaker-components-for-kubeflow-pipelines.html
 
 # <b> MLflow Components:</b>
 
@@ -93,7 +91,7 @@ Optimized:
 
 
 
-<b> ML Platform:</b>
+# <b> ML Platform:</b>
 <img width="669" alt="image" src="https://user-images.githubusercontent.com/78783675/167519706-6aeb95dd-c1e7-4f25-a620-ebb59858566c.png">
 
 
