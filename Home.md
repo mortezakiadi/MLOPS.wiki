@@ -71,7 +71,7 @@ Optimized:
 
 ![image](https://user-images.githubusercontent.com/78783675/170890509-ad36ee92-0dc4-4e86-8104-dd4fffa65575.png)
 
-<b> KubeFlow:</b>
+## <b> KubeFlow:</b>
 <img width="1092" alt="image" src="https://user-images.githubusercontent.com/78783675/167474900-7b3eed98-b4c6-482f-bea2-822d3e0edccf.png">
 
 <b> KubeFlow Pipeline Components and Experiments:</b>
