@@ -83,7 +83,11 @@ Optimized:
 
 > [SageMaker Components for Kubeflow Pipelines](https://docs.aws.amazon.com/sagemaker/latest/dg/kubernetes-sagemaker-components-for-kubeflow-pipelines.html)
 
-<b> MLflow Components:</b>
+### <b> SageMaker Components for Kubeflow:</b>
+
+> https://docs.aws.amazon.com/sagemaker/latest/dg/kubernetes-sagemaker-components-for-kubeflow-pipelines.html
+
+# <b> MLflow Components:</b>
 
 <img width="423" alt="image" src="https://user-images.githubusercontent.com/78783675/167475259-58b05c80-f1a1-4004-843b-602c92cd175e.png">
 
@@ -93,20 +97,18 @@ Optimized:
 <img width="669" alt="image" src="https://user-images.githubusercontent.com/78783675/167519706-6aeb95dd-c1e7-4f25-a620-ebb59858566c.png">
 
 
-<b> MLOps can have many environments, pipelines and repositories:</b>
+# <b> MLOps can have many environments, pipelines and repositories:</b>
 
 ![image](https://user-images.githubusercontent.com/78783675/167523116-691eb7be-7876-4577-a734-eb820ba29311.png)
 
-<b> MLOps Workload Orchestrator: </b>
+# <b> MLOps Workload Orchestrator: </b>
 
 > https://aws.amazon.com/solutions/implementations/mlops-workload-orchestrator/
 
 ![image](https://user-images.githubusercontent.com/78783675/167891875-d735261a-353c-4cad-87dc-ef56500ceae4.png)
 
 
-<b> SageMaker Components for Kubeflow:</b>
 
-> https://docs.aws.amazon.com/sagemaker/latest/dg/kubernetes-sagemaker-components-for-kubeflow-pipelines.html
 
 
 
