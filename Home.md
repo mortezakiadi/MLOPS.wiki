@@ -1,6 +1,9 @@
 Welcome to the MLOPS wiki!
 
-**Module 0:**
+## Feature Store idea:
+
+<img width="748" alt="image" src="https://user-images.githubusercontent.com/78783675/170877760-48755e80-1d3a-4eff-85ed-745e925d4178.png">
+
 
 Links:
 
