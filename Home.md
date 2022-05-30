@@ -144,7 +144,7 @@ CACE: [ “Changing Anything Changes Everything” ](https://proceedings.neurips
 
 ![image](https://user-images.githubusercontent.com/78783675/168126875-5b089412-3f6b-4469-9407-57f056969dc8.png)
 
-![image](https://user-images.githubusercontent.com/78783675/168126957-30361f9f-f9e8-44c8-814d-391d02544df2.png)
+![image](https://user-images.githubusercontent.com/78783675/170900986-abe47355-9bb1-420e-8a3b-464eee81e6e7.png)
 
 
 ![image](https://user-images.githubusercontent.com/78783675/168127019-ae3fdbdd-86bb-4260-8f50-a7ce41dc74d7.png)
