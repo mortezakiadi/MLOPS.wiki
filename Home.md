@@ -155,3 +155,8 @@ CACE: [ “Changing Anything Changes Everything” ](https://proceedings.neurips
 
 > [Deploy shadow ML models in Amazon SageMaker](https://aws.amazon.com/blogs/machine-learning/deploy-shadow-ml-models-in-amazon-sagemaker/)
 
+
+# Monitoring:
+
+![image](https://user-images.githubusercontent.com/78783675/170911407-e0776519-6a46-428f-8108-2b827c6e37de.png)
+
