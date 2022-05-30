@@ -138,16 +138,20 @@ CACE: [ “Changing Anything Changes Everything” ](https://proceedings.neurips
 
 # <b> Deployment Strategies</b>
 
+> Standard Deployment:
+![image](https://user-images.githubusercontent.com/78783675/170901143-25dc4cb4-01aa-4988-883d-665402d7dbba.png)
 
-![image](https://user-images.githubusercontent.com/78783675/168126511-d86842d5-21ed-4cbd-8428-0729b10ca35b.png)
+> A/B Testing:
+![image](https://user-images.githubusercontent.com/78783675/170901173-ada94cb3-8431-42ba-9a25-144b087215dd.png)
 
+> B/G Deployments:
+![image](https://user-images.githubusercontent.com/78783675/170901228-215480c2-06ee-4bb6-ae3b-db10069a44c4.png)
 
-![image](https://user-images.githubusercontent.com/78783675/168126875-5b089412-3f6b-4469-9407-57f056969dc8.png)
+> Canary Deployment:
+![image](https://user-images.githubusercontent.com/78783675/170901259-e9bc4fa9-b478-4eec-988b-ce27a92aaed6.png)
 
-![image](https://user-images.githubusercontent.com/78783675/170900986-abe47355-9bb1-420e-8a3b-464eee81e6e7.png)
-
-
-![image](https://user-images.githubusercontent.com/78783675/168127019-ae3fdbdd-86bb-4260-8f50-a7ce41dc74d7.png)
+> Shadow Deployment:
+![image](https://user-images.githubusercontent.com/78783675/170901300-abbfa058-0ffc-4af6-8771-bc9375ece46f.png)
 
 
 
