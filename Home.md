@@ -119,6 +119,12 @@ CACE: [ “Changing Anything Changes Everything” ](https://proceedings.neurips
 # ML Model Formats:
 ![image](https://user-images.githubusercontent.com/78783675/170897658-58c2f7bd-f67a-4db3-b1d3-36c88b80fe55.png)
 
+
+# Packaging the model:
+
+![image](https://user-images.githubusercontent.com/78783675/170897900-37a6215a-b092-41f4-92e2-612a41c382ab.png)
+
+
 # <b> Real time inference:</b>
 
 ![image](https://user-images.githubusercontent.com/78783675/167958920-cc613390-176f-4954-bda0-e3c83c466280.png)
