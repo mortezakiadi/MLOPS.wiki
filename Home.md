@@ -65,8 +65,7 @@ CACE: [ “Changing Anything Changes Everything” ](https://proceedings.neurips
 
 # Automation and Orchestration: 
 
-![image](https://user-images.githubusercontent.com/78783675/170888583-d943b8f2-f8ef-46a9-9588-5dd8e584b19b.png)
-
+![image](https://user-images.githubusercontent.com/78783675/171037233-abcdc295-ff1e-4060-8750-b8b6d7d26d17.png)
 
 ## <b> Apache Airflow:</b>
 
