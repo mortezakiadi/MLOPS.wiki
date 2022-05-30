@@ -127,6 +127,10 @@ CACE: [ “Changing Anything Changes Everything” ](https://proceedings.neurips
 # Deployment Patterns:
 ![image](https://user-images.githubusercontent.com/78783675/170899614-b20b9009-aa1d-493f-a177-c7d5ef7a1d44.png)
 
+# Inference infrastructures:
+![image](https://user-images.githubusercontent.com/78783675/170899923-51ab4873-acc6-4da5-a811-9b5453369ed8.png)
+
+
 # <b> Real time inference:</b>
 
 ![image](https://user-images.githubusercontent.com/78783675/167958920-cc613390-176f-4954-bda0-e3c83c466280.png)
