@@ -158,5 +158,4 @@ CACE: [ “Changing Anything Changes Everything” ](https://proceedings.neurips
 
 # Monitoring:
 
-![image](https://user-images.githubusercontent.com/78783675/170911407-e0776519-6a46-428f-8108-2b827c6e37de.png)
-
+![image](https://user-images.githubusercontent.com/78783675/170914339-81b35a2d-1712-4e6a-a70a-6fe80bef1170.png)
