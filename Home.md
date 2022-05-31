@@ -1,5 +1,10 @@
 Welcome to the MLOPS wiki!
 
+# CI/CD (deployment centric) vs. ML Pipeline (experiment centric) views:
+
+![image](https://user-images.githubusercontent.com/78783675/171191627-ac558fd8-6267-4b71-962e-9dae7942af46.png)
+
+
 # Feature Store idea:
 
 <img width="748" alt="image" src="https://user-images.githubusercontent.com/78783675/170877760-48755e80-1d3a-4eff-85ed-745e925d4178.png">
