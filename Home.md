@@ -6,6 +6,7 @@ Welcome to the MLOPS wiki!
 
 ![image](https://user-images.githubusercontent.com/78783675/171192936-ed8f069e-11ef-4395-a147-f6306d02324c.png)
 
+![image](https://user-images.githubusercontent.com/78783675/171194375-92f8a38a-600b-41c1-9663-8b5b44c198fe.png)
 
 # Feature Store idea:
 
