@@ -14,7 +14,7 @@ Welcome to the MLOPS wiki!
 
 # Experiments idea:
 
-![image](https://user-images.githubusercontent.com/78783675/170878008-64e38d92-eb81-4dbb-881c-52684d4499fc.png)
+<img width="817" alt="image" src="https://user-images.githubusercontent.com/78783675/175380241-c5ea4363-f453-406b-8f33-cf51eebb095d.png">
 
 
 # Links:
