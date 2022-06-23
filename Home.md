@@ -2,11 +2,11 @@ Welcome to the MLOPS wiki!
 
 # CI/CD (deployment centric) vs. ML Pipeline (experiment centric) views:
 
-![image](https://user-images.githubusercontent.com/78783675/171191627-ac558fd8-6267-4b71-962e-9dae7942af46.png)
+<img width="746" alt="image" src="https://user-images.githubusercontent.com/78783675/175378806-4fe44c22-a2bc-4e20-a67b-5e5281b58129.png">
 
-![image](https://user-images.githubusercontent.com/78783675/171192936-ed8f069e-11ef-4395-a147-f6306d02324c.png)
+<img width="746" alt="image" src="https://user-images.githubusercontent.com/78783675/175378881-3ac9ae1f-fe7c-4ccf-a570-53c56a1a26f1.png">
 
-![image](https://user-images.githubusercontent.com/78783675/171194375-92f8a38a-600b-41c1-9663-8b5b44c198fe.png)
+<img width="746" alt="image" src="https://user-images.githubusercontent.com/78783675/175378972-288b6fa1-d98a-41e1-b61c-5e4971f7f82c.png">
 
 # Feature Store idea:
 
