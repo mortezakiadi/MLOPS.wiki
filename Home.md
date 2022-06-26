@@ -1,5 +1,10 @@
 Welcome to the MLOPS wiki!
 
+Here are my own developed mindmap links:
+[Day 1 mindmap](https://xmind.net/m/6F6Xxc/)
+[Day 2 mindmap](https://xmind.net/m/93TKuh/) 
+[Day 3 mindmap](https://xmind.net/m/GJDYvN/)
+
 # CI/CD (deployment centric) vs. ML Pipeline (experiment centric) views:
 
 <img width="746" alt="image" src="https://user-images.githubusercontent.com/78783675/175378806-4fe44c22-a2bc-4e20-a67b-5e5281b58129.png">
