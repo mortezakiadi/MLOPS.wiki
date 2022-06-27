@@ -156,13 +156,13 @@ CACE: [ “Changing Anything Changes Everything” ](https://proceedings.neurips
 # <b> Deployment Strategies</b>
 
 > Standard Deployment:
-![image](https://user-images.githubusercontent.com/78783675/170901143-25dc4cb4-01aa-4988-883d-665402d7dbba.png)
+<img width="808" alt="image" src="https://user-images.githubusercontent.com/78783675/175852165-4ed23d24-1bc2-4645-b257-2f341264b707.png">
 
 > A/B Testing:
-![image](https://user-images.githubusercontent.com/78783675/170901173-ada94cb3-8431-42ba-9a25-144b087215dd.png)
+<img width="808" alt="image" src="https://user-images.githubusercontent.com/78783675/175852437-3d2c9c24-e88e-4dc9-9d36-ce208abd60f3.png">
 
 > B/G Deployments:
-![image](https://user-images.githubusercontent.com/78783675/170901228-215480c2-06ee-4bb6-ae3b-db10069a44c4.png)
+![image](https://user-images.githubusercontent.com/78783675/175853202-dd57b46d-bbb3-4014-b4fe-75dd656309ed.png)
 
 > Canary Deployment:
 ![image](https://user-images.githubusercontent.com/78783675/170901259-e9bc4fa9-b478-4eec-988b-ce27a92aaed6.png)
