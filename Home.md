@@ -7,7 +7,7 @@ Here are my own developed mindmap links:
 
 [Day 2 mindmap](https://xmind.net/m/93TKuh/) 
 
-[Day 3 mindmap](https://xmind.net/m/GJDYvN/)
+[Day 3 mindmap](https://www.xmind.net/m/Mtj2qA)
 
 
 # CI/CD (deployment centric) vs. ML Pipeline (experiment centric) views:
