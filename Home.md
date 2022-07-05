@@ -158,17 +158,17 @@ CACE: [ “Changing Anything Changes Everything” ](https://proceedings.neurips
 > Standard Deployment:
 <img width="808" alt="image" src="https://user-images.githubusercontent.com/78783675/175852165-4ed23d24-1bc2-4645-b257-2f341264b707.png">
 
-> A/B Testing:
-<img width="808" alt="image" src="https://user-images.githubusercontent.com/78783675/175852437-3d2c9c24-e88e-4dc9-9d36-ce208abd60f3.png">
-
 > B/G Deployments:
-![image](https://user-images.githubusercontent.com/78783675/175853202-dd57b46d-bbb3-4014-b4fe-75dd656309ed.png)
-
-> Canary Deployment:
-![image](https://user-images.githubusercontent.com/78783675/170901259-e9bc4fa9-b478-4eec-988b-ce27a92aaed6.png)
+![image](https://user-images.githubusercontent.com/78783675/177353712-6a08745c-c250-4c24-95fe-d9f351373380.png)
 
 > Shadow Deployment:
-![image](https://user-images.githubusercontent.com/78783675/170901300-abbfa058-0ffc-4af6-8771-bc9375ece46f.png)
+![image](https://user-images.githubusercontent.com/78783675/177355342-94b6a0f4-3da6-4d3a-8b55-8473c4dccde3.png)
+
+> Canary Deployment:
+![image](https://user-images.githubusercontent.com/78783675/177355847-391dd272-0e88-48d6-8fc4-4becf22a3453.png)
+
+> A/B Testing:
+<img width="808" alt="image" src="https://user-images.githubusercontent.com/78783675/175852437-3d2c9c24-e88e-4dc9-9d36-ce208abd60f3.png">
 
 > [Deploy shadow ML models in Amazon SageMaker](https://aws.amazon.com/blogs/machine-learning/deploy-shadow-ml-models-in-amazon-sagemaker/)
 
