@@ -170,6 +170,8 @@ CACE: [ “Changing Anything Changes Everything” ](https://proceedings.neurips
 > A/B Testing:
 <img width="808" alt="image" src="https://user-images.githubusercontent.com/78783675/175852437-3d2c9c24-e88e-4dc9-9d36-ce208abd60f3.png">
 
+### NOTE: You can use **production variant** for _A/B testing_ and _Canary Testing_
+
 > [Deploy shadow ML models in Amazon SageMaker](https://aws.amazon.com/blogs/machine-learning/deploy-shadow-ml-models-in-amazon-sagemaker/)
 
 
