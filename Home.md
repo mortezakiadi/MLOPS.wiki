@@ -1,7 +1,7 @@
 Welcome to the MLOPS wiki!
 
 ### Mindmap links for all days
-Here are my own developed [mindmaps(https://xmind.net/m/RBKDmk/#)]
+Here are my own developed [mindmaps](https://xmind.net/m/RBKDmk/#)
 
 
 
