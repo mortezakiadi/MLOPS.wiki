@@ -164,6 +164,8 @@ CACE: [ “Changing Anything Changes Everything” ](https://proceedings.neurips
 > Shadow Deployment:
 ![image](https://user-images.githubusercontent.com/78783675/177355342-94b6a0f4-3da6-4d3a-8b55-8473c4dccde3.png)
 
+> [Deploy shadow ML models in Amazon SageMaker](https://aws.amazon.com/blogs/machine-learning/deploy-shadow-ml-models-in-amazon-sagemaker/)
+
 > Canary Deployment:
 ![image](https://user-images.githubusercontent.com/78783675/177355847-391dd272-0e88-48d6-8fc4-4becf22a3453.png)
 
@@ -172,7 +174,6 @@ CACE: [ “Changing Anything Changes Everything” ](https://proceedings.neurips
 
 ### NOTE: You can use **production variant** for _A/B testing_ and _Canary Testing_
 
-> [Deploy shadow ML models in Amazon SageMaker](https://aws.amazon.com/blogs/machine-learning/deploy-shadow-ml-models-in-amazon-sagemaker/)
 
 
 # Monitoring:
